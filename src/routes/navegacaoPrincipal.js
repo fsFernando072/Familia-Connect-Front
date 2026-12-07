@@ -7,6 +7,7 @@ import categoriasIcon from "../assets/icones-pagina-inicial/categorias.png";
 import dashboardIcon from "../assets/icones-pagina-inicial/dashboard.png";
 import estoqueIcon from "../assets/icones-pagina-inicial/estoque.png";
 import historicoEntregaIcon from "../assets/icones-pagina-inicial/historico-entrega.png";
+import logo from "../assets/logo.png";
 // Itens do menu lateral, na ordem em que aparecem.
 export const itensMenu = [
     { titulo: "Início", rota: "/pagina-inicial", Icone: Home },
