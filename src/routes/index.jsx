@@ -30,6 +30,7 @@ function AppRoutes() {
         <BrowserRouter>
             <Routes>
                 <Route path="/" element={<Login />} />
+                <Route path="/redefinir-senha" element={<Login />} />
                 <Route element={<LayoutPrincipal />}>
                     <Route path="/pagina-inicial" element={<PaginaInicial />} />
 
