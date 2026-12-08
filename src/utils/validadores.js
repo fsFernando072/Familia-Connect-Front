@@ -50,3 +50,8 @@ export function dataValida(br) {
     const dt = new Date(a, m - 1, d);
     return dt.getFullYear() === a && dt.getMonth() === m - 1 && dt.getDate() === d;
 }
+
+// Validação simples de e-mail (algo@dominio.ext). O back-end revalida com @Email.
+export function validarEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email ?? "").trim());
+}

@@ -6,7 +6,7 @@ export const LIMITES = {
     categoria: { nome: { min: 3, max: 45 } },
     cargo: { nome: { min: 3, max: 45 }, descricao: { min: 3, max: 200 } },
     produto: { nome: { min: 3, max: 45 }, descricao: { min: 3, max: 100 } },
-    funcionario: { nome: { min: 3, max: 100 }, senha: { min: 8, max: 100 } },
+    funcionario: { nome: { min: 3, max: 100 }, email: { max: 150 }, senha: { min: 8, max: 100 } },
     pessoa: {
         nome: { min: 3, max: 100 },
         rg: { min: 7, max: 9 },

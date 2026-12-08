@@ -30,6 +30,7 @@ const STATUS_COM_PRIORIDADE_DO_BACK = [400, 422];
 const ROTULOS_CAMPOS = {
     nome: "Nome",
     cpf: "CPF",
+    email: "E-mail",
     rg: "RG",
     senha: "Senha",
     telefone: "Telefone",
